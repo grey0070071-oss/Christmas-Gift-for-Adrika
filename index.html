@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Christmas Thing for Adrika 🎄</title>
+<style>
+:root{--red:#9d3037;--deep:#253d34;--green:#496b58;--cream:#fff8eb;--gold:#c69a50;--ink:#342e2a;--muted:#796e62}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f1e8d8;color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#9b7b55 0.6px,transparent .6px);background-size:13px 13px;z-index:-1}
+nav{position:sticky;top:0;z-index:10;background:rgba(37,61,52,.96);display:flex;justify-content:center;gap:20px;padding:13px 10px;flex-wrap:wrap}
+nav a{color:#fff4df;text-decoration:none;font:11px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+nav a:hover{color:#e7c27c}
+.hero{min-height:92vh;display:grid;place-items:center;padding:55px 18px;background:linear-gradient(145deg,#20392f,#355545 60%,#8e3338);position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✦";position:absolute;color:#e6c98b;opacity:.45;font-size:70px}
+.hero:before{top:12%;left:12%}.hero:after{bottom:14%;right:13%;font-size:48px}
+.hero-card{max-width:760px;text-align:center;color:#fff8eb;border:1px solid rgba(231,194,124,.65);padding:clamp(30px,7vw,70px) clamp(20px,6vw,65px);position:relative;background:rgba(13,30,24,.18);box-shadow:0 20px 70px #10241d55}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#e8ca8d}
+h1{font-size:clamp(48px,10vw,88px);font-weight:normal;line-height:.95;margin:22px 0 18px}
+.hero p{font-size:18px;line-height:1.7;max-width:530px;margin:0 auto;color:#f6e9d2}
+.stamp{display:inline-block;border:1px solid #e6c98b;color:#f2dba9;padding:9px 17px;margin-top:30px;font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;transform:rotate(-3deg)}
+section{padding:82px 18px}
+.wrap{max-width:850px;margin:auto}
+.section-kicker{text-align:center;color:var(--red);font:10px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+h2{text-align:center;font-size:clamp(32px,6vw,48px);font-weight:normal;color:var(--deep);margin:12px 0 18px}
+.intro{text-align:center;max-width:620px;margin:0 auto 35px;color:var(--muted);font-size:16px;line-height:1.8}
+.paper{background:var(--cream);padding:clamp(25px,6vw,48px);box-shadow:0 12px 35px #57462b18;border:1px solid #e4d4b9;position:relative}
+.paper:before{content:"";position:absolute;inset:8px;border:1px solid #eadcc6;pointer-events:none}
+.letter{font-size:17px;line-height:1.95;position:relative}
+.letter .sign{font-style:italic;color:var(--red);font-size:20px;margin-top:22px}
+.dark{background:var(--deep);color:#fff6e8}
+.dark h2{color:#fff4df}.dark .section-kicker{color:#e5c17d}.dark .intro{color:#d7d0c3}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:34px}
+.card{background:#fff8eb;color:var(--ink);padding:25px 22px;border-top:3px solid var(--gold);min-height:170px;box-shadow:0 8px 25px #14291f22}
+.card .icon{font-size:27px}.card h3{font-weight:normal;font-size:23px;color:var(--red);margin:12px 0 8px}.card p{font:14px/1.7 Arial,sans-serif;color:#655c53;margin:0}
+.notice{background:#f8f0e2;border-left:4px solid var(--red);padding:25px 28px;margin:30px auto;max-width:680px;font-size:16px;line-height:1.9;box-shadow:0 8px 25px #30251a12}
+.notice strong{color:var(--red)}
+button{border:0;background:var(--red);color:white;padding:13px 23px;font:11px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;transition:.2s}
+button:hover{background:#76252b;transform:translateY(-2px)}
+.center{text-align:center}
+.reveal{display:none;margin:22px auto 0;max-width:620px;background:#fff8eb;color:var(--deep);padding:25px;border:1px solid #d7bd8d;font-size:19px;line-height:1.7}
+.well{max-width:650px;margin:auto;text-align:center;background:#fff8eb;color:var(--ink);padding:35px 25px;border:1px solid #ddcba9;box-shadow:0 15px 40px #12251b25}
+.well textarea{width:100%;min-height:90px;resize:vertical;border:1px solid #d9c7a7;background:#fffdf8;padding:13px;font:15px Georgia,serif;margin:18px 0;color:var(--ink)}
+.blessing{display:none;margin-top:22px;color:var(--red);font-size:22px;line-height:1.6}
+.footer{background:#1d3028;color:#e8ddc9;text-align:center;padding:35px 15px;font:11px Arial,sans-serif;letter-spacing:1.5px}
+.snow{position:fixed;top:-15px;color:#fff8e8;opacity:.7;pointer-events:none;z-index:20;animation:fall linear forwards;text-shadow:0 0 5px #fff}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);opacity:.1}}
+@media(max-width:520px){nav{gap:12px}nav a{font-size:9px}.hero{min-height:82vh}.letter{font-size:16px}section{padding:65px 16px}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#note">A little note</a><a href="#pfp">PFP department</a><a href="#disclaimer">Disclaimer</a><a href="#wishes">Christmas wishes</a><a href="#well">Wishing well</a>
+</nav>
+<header class="hero">
+  <div class="hero-card">
+    <div class="eyebrow">A tiny Christmas surprise</div>
+    <h1>Hey,<br>Adrika ✦</h1>
+    <p>One little festive corner of the internet, made just to wish you a very Merry Christmas.</p>
+    <div class="stamp">Officially not a couple · Just matching PFPs</div>
+  </div>
+</header>
+
+<section id="note">
+  <div class="wrap">
+    <div class="section-kicker">A message from Reinhard</div>
+    <h2>Just a little note</h2>
+    <p class="intro">We might not have a whole novel's worth of conversations, but that doesn't mean you don't matter.</p>
+    <div class="paper">
+      <div class="letter">
+        Hey Adrika!
+        <br><br>
+        Merry Christmas! 🎄 I didn't know exactly what to make for you, so here's a small website instead. Consider it a festive delivery from your favourite source of unnecessary GC chaos.
+        <br><br>
+        We share PFPs, act like familiar faces in the GC, and somehow manage to know surprisingly little about each other. Honestly, that's a pretty funny friendship origin story.
+        <br><br>
+        Jokes aside, I do care about you. Even if we don't talk all that much, I hope things go well for you, you get plenty of reasons to smile, and the coming year treats you kindly.
+        <br><br>
+        Have a lovely Christmas, Adrika. Stay happy, take care of yourself, and don't let the world steal your sparkle.
+        <div class="sign">— Reinhard ♡</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pfp" class="dark">
+  <div class="wrap">
+    <div class="section-kicker">A highly serious department</div>
+    <h2>The Matching PFP Department</h2>
+    <p class="intro">A prestigious institution dedicated to matching profile pictures and causing mild confusion in group chats.</p>
+    <div class="cards">
+      <div class="card"><div class="icon">🖼️</div><h3>Matching PFPs</h3><p>Evidence that two people can coordinate profile pictures without needing a 40-page explanation.</p></div>
+      <div class="card"><div class="icon">🎭</div><h3>GC Behaviour</h3><p>Our public interactions may suggest a whole backstory. The actual lore is still loading.</p></div>
+      <div class="card"><div class="icon">🏅</div><h3>Special Recognition</h3><p>For putting up with the nonsense and remaining part of this very questionable PFP arrangement.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="disclaimer">
+  <div class="wrap">
+    <div class="section-kicker">A public service announcement</div>
+    <h2>A small disclaimer 💀</h2>
+    <p class="intro">A few things worth saying before I return to being a menace.</p>
+    <div class="notice">
+      I know I can be a little too much sometimes. My GC personality has a mind of its own, and apparently my habit of casually flirting with the boys for absolutely no reason hasn't exactly helped my case. 😭<br><br>
+      I'm straight, I promise — just occasionally committed to confusing the entire GC.<br><br>
+      I know I can be annoying sometimes and might've said things you didn't like. I don't mean to offend you, and if I have, I'm sorry. I do care about you, even if I don't always show it.<br><br>
+      Also, istg your <strong>“??”</strong> gets me every time 😭 Main kuch bhi karu and you just reply with “??” lmaoo. I know half the time I've probably done something that's annoyed you, but still that reaction is too funny.<br><br>
+      I'll try to behave a little better and not get on your nerves too much. Can't guarantee anything though 😭
+    </div>
+    <div class="center"><button onclick="document.getElementById('apologyReveal').style.display='block'">One final clarification</button>
+      <div class="reveal" id="apologyReveal">I shall attempt to behave like a normal human being in the GC.<br><small>(Terms and conditions apply. Results may vary.)</small> 😭</div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="wishes">
+  <div class="wrap">
+    <div class="section-kicker">A little festive wish</div>
+    <h2>For your next chapter</h2>
+    <p class="intro">I hope the next year brings you good surprises, peaceful days, fun memories, and people who make life a little easier.</p>
+    <div class="cards">
+      <div class="card"><div class="icon">✨</div><h3>More happiness</h3><p>May you find a hundred little reasons to smile, even on ordinary days.</p></div>
+      <div class="card"><div class="icon">🌟</div><h3>Good things ahead</h3><p>May the things you're hoping and working for slowly find their way to you.</p></div>
+      <div class="card"><div class="icon">🕯️</div><h3>Peace & comfort</h3><p>May life be gentle with you, and may you always have support when you need it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="well">
+  <div class="wrap">
+    <div class="section-kicker">Make a little wish</div>
+    <h2>Adrika's Wishing Well ✨</h2>
+    <p class="intro">Think of a wish, keep it close, and let the Christmas magic do its thing.</p>
+    <div class="well">
+      <div style="font-size:38px">❄️ 🕯️ ❄️</div>
+      <p style="font-size:17px;line-height:1.7">Close your eyes for a moment and make a wish.</p>
+      <textarea id="wish" placeholder="Your wish stays yours..."></textarea>
+      <button onclick="bless()">Make my wish ✨</button>
+      <div class="blessing" id="blessing">You have been blessed by Reinhard.<br>Your wish shall come true now. ♡</div>
+    </div>
+  </div>
+</section>
+<footer class="footer">MADE WITH A LITTLE CHRISTMAS MAGIC · REINHARD © 2026</footer>
+<script>
+function bless(){document.getElementById('blessing').style.display='block';}
+function snowflake(){const s=document.createElement('div');s.className='snow';s.textContent=['❄','✦','❅'][Math.floor(Math.random()*3)];s.style.left=Math.random()*100+'vw';s.style.fontSize=(10+Math.random()*13)+'px';s.style.animationDuration=(6+Math.random()*7)+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),14000)}
+setInterval(snowflake,650);
+</script>
+</body>
+</html>
